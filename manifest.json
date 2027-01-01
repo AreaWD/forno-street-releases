@@ -1,9 +1,9 @@
 {
   "packageName": "com.areawd.mobile.fornostreet",
-  "versionCode": 7,
-  "versionName": "0.7.0",
-  "size": 1279429,
-  "sha256": "809f1f73c9293498bdfd608e49a93bfe6350adaaffa33f571cfdcae22351d883",
-  "apkUrl": "https://github.com/AreaWD/forno-street-releases/releases/download/v0.7.0/Forno-Street-v0.7-Android.apk",
-  "notes": "Новый HUD Arcade Tycoon по выбранному референсу: ресурсы, карта, кухня, склад, отчёты и настройки. Сохранения и экономика без изменений."
+  "versionCode": 9,
+  "versionName": "0.7.2",
+  "size": 1283525,
+  "sha256": "3242dd294a7f9ebbd5efb833974cc4398990fc66b0b2302d4066034a87841efb",
+  "apkUrl": "https://github.com/AreaWD/forno-street-releases/releases/download/v0.7.2/Forno-Street-v0.7.2-Android.apk",
+  "notes": "Проверочный выпуск нового установщика: отображение актуальной версии при ручной проверке. HUD, 3D-карта и сохранения без изменений."
 }
