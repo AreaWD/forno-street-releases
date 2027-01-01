@@ -1,9 +1,9 @@
 {
   "packageName": "com.areawd.mobile.fornostreet",
-  "versionCode": 5,
-  "versionName": "0.5.0",
-  "size": 701461,
-  "sha256": "a673ef471458c237cc443b02675a76d79cd64ecaf8e9ddf6129c4cf24ed8a761",
-  "apkUrl": "https://github.com/AreaWD/forno-street-releases/releases/download/v0.5.0/Forno-Street-v0.5-Android.apk",
-  "notes": "Обновлённый HUD. Тестовая сборка без встроенного обновления."
+  "versionCode": 6,
+  "versionName": "0.6.0",
+  "size": 709653,
+  "sha256": "325a7f3728569b8e810bade9d863716c883f9b94a9afa0c42d7677a2be209edf",
+  "apkUrl": "https://github.com/AreaWD/forno-street-releases/releases/download/v0.6.0/Forno-Street-v0.6-Android.apk",
+  "notes": "Встроенное обновление, новый постоянный ключ подписи. Для перехода с v0.5 необходима разовая переустановка."
 }
