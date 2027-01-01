@@ -1,9 +1,9 @@
 {
   "packageName": "com.areawd.mobile.fornostreet",
-  "versionCode": 9,
-  "versionName": "0.7.2",
-  "size": 1283525,
-  "sha256": "3242dd294a7f9ebbd5efb833974cc4398990fc66b0b2302d4066034a87841efb",
-  "apkUrl": "https://github.com/AreaWD/forno-street-releases/releases/download/v0.7.2/Forno-Street-v0.7.2-Android.apk",
-  "notes": "Проверочный выпуск нового установщика: отображение актуальной версии при ручной проверке. HUD, 3D-карта и сохранения без изменений."
+  "versionCode": 10,
+  "versionName": "0.8.0",
+  "size": 1287813,
+  "sha256": "353e0af6c18d5b0400b6a5248fc6a232c08a947c08fe53eeae9fbfdddd0c0e33",
+  "apkUrl": "https://github.com/AreaWD/forno-street-releases/releases/download/v0.8.0/Forno-Street-v0.8.0-Android.apk",
+  "notes": "Бесконечная смена, развитие спроса, расширение ресторана и шесть районов для филиалов."
 }
