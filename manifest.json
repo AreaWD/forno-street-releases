@@ -1,9 +1,9 @@
 {
   "packageName": "com.areawd.mobile.fornostreet",
-  "versionCode": 10,
-  "versionName": "0.8.0",
-  "size": 1287813,
-  "sha256": "353e0af6c18d5b0400b6a5248fc6a232c08a947c08fe53eeae9fbfdddd0c0e33",
-  "apkUrl": "https://github.com/AreaWD/forno-street-releases/releases/download/v0.8.0/Forno-Street-v0.8.0-Android.apk",
-  "notes": "Бесконечная смена, развитие спроса, расширение ресторана и шесть районов для филиалов."
+  "versionCode": 16,
+  "versionName": "0.13.0",
+  "size": 1320779,
+  "sha256": "791c120a3c31cbedb3b64435a49a405f7ae4250a31d1396ab1c4a57557750766",
+  "apkUrl": "https://github.com/AreaWD/forno-street-releases/releases/download/v0.13.0/Forno-Street-v0.13.0-Android.apk",
+  "notes": "Большой живой город: 64 квартала, 128 помещений, 8 пригородов, аренда и покупка недвижимости, расширение сети, доставка."
 }
